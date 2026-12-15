@@ -1,0 +1,36 @@
+# navbytes
+
+> Independent software studio by Naveen Kumar (https://navbytes.io), building native Apple apps, macOS utilities, and open-source tools for AI-assisted workflows.
+
+## iPhone & iPad Apps
+- **Tripto** (https://tripto.navbytes.io) — Group trip planner with shared itineraries, offline tickets & AI MCP access. App Store: https://apps.apple.com/app/id6789917838 | MCP Guide: https://tripto.navbytes.io/guides/ai-trip-planner-mcp
+- **Nourish** (https://nourish.navbytes.io) — AI nutrition tracker built for one-tap logging. App Store: https://apps.apple.com/app/id6758568774
+- **SpotHK** (https://spothk.navbytes.io) — Real-time Hong Kong car park vacancies & pricing. App Store: https://apps.apple.com/app/id6758913861
+- **Chessling** (https://chessling.navbytes.io) — A calm daily chess coach for kids ages 6–10. App Store: https://apps.apple.com/app/id6806783762
+- **Chessimals** (https://chessimals.navbytes.io) — Wordless, no-lose chess for younger kids ages 4–8. App Store: https://apps.apple.com/app/id6802131546
+- **Go Garden** (https://gogarden.navbytes.io) — Calm, offline Go (Baduk / Weiqi) for iPhone & iPad. App Store: https://apps.apple.com/app/id6811286975
+
+## macOS, Web & Open Source Tools
+- **Stackbar** (https://stackbar.app) — Native macOS launcher extended in one Swift file.
+- **Kundalika** (https://kundalika.app) — Free Vedic kundli matching in your browser.
+- **roost** (https://navbytes.github.io/roost/) — Session-native terminal multiplexer for AI agent CLIs.
+- **gh-tui** (https://navbytes.github.io/gh-tui/) — Keyboard-driven GitHub cockpit in the terminal.
+- **nt** (https://github.com/navbytes/nt) — Plain-file task & note memory for humans and AI.
+- **Pacify** (https://github.com/navbytes/pacify) — Comprehensive proxy configuration manager for Chrome.
+
+## Public Domains & Endpoints
+- `tripto.navbytes.io` (Web & Shares) — Tripto landing page, guides & live web trip itineraries (https://tripto.navbytes.io)
+- `mcp.tripto.navbytes.io` (MCP Endpoint) — Hosted Streamable HTTP MCP server for AI trip planning (https://tripto.navbytes.io/guides/ai-trip-planner-mcp)
+- `nourish.navbytes.io` (Web) — Nourish AI nutrition & saved-meal tracker (https://nourish.navbytes.io)
+- `spothk.navbytes.io` (Web) — SpotHK Hong Kong live parking finder (https://spothk.navbytes.io)
+- `api.spothk.navbytes.io` (Edge API) — Real-time car park vacancy & tariff feed for SpotHK (https://spothk.navbytes.io)
+- `chessling.navbytes.io` (Web) — Chessling daily chess coach for kids (ages 6–10) (https://chessling.navbytes.io)
+- `chessimals.navbytes.io` (Web) — Chessimals wordless chess for kids (ages 4–8) (https://chessimals.navbytes.io)
+- `gogarden.navbytes.io` (Web) — Go Garden calm offline Go / Baduk for iOS (https://gogarden.navbytes.io)
+- `stackbar.navbytes.io` (Web · macOS) — Stackbar native macOS launcher & Swift plugin docs (https://stackbar.app)
+- `kundalika.app` (Companion Domain) — Kundalika browser-side Vedic kundli matching (https://kundalika.app)
+
+## Links
+- Studio Home: https://navbytes.io
+- GitHub: https://github.com/navbytes
+- Sitemap: https://navbytes.io/sitemap.xml

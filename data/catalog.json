@@ -1,0 +1,279 @@
+{
+  "site": {
+    "name": "navbytes",
+    "domain": "navbytes.io",
+    "url": "https://navbytes.io",
+    "title": "navbytes — Independent iOS Apps, macOS & Developer Tools",
+    "description": "Independent software studio by Naveen Kumar building native iPhone & iPad apps, macOS utilities, and open-source developer tools.",
+    "author": "Naveen Kumar",
+    "github": "https://github.com/navbytes",
+    "year": 2026
+  },
+  "apps": [
+    {
+      "slug": "tripto",
+      "name": "Tripto",
+      "tagline": "Group trip planner with shared itineraries, offline tickets & AI MCP access",
+      "description": "Day-by-day itineraries in each stop's local time zone, packing checklists, offline attachments, live web share links with no app required, and a hosted MCP server for AI assistants.",
+      "category": "Travel",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "featured": true,
+      "host": "tripto.navbytes.io",
+      "url": "https://tripto.navbytes.io",
+      "secondaryUrl": "https://tripto.navbytes.io/guides/ai-trip-planner-mcp",
+      "secondaryLabel": "MCP Guide",
+      "appStoreId": "6789917838",
+      "appStoreUrl": "https://apps.apple.com/app/id6789917838",
+      "icon": "/icons/tripto.jpg",
+      "accent": "#C85A2B",
+      "highlights": [
+        "Offline-first",
+        "No-app web shares",
+        "Hosted MCP server"
+      ]
+    },
+    {
+      "slug": "nourish",
+      "name": "Nourish",
+      "tagline": "AI nutrition tracker built for one-tap logging",
+      "description": "Save meals you eat often and log calories, protein, water, and weight in a single tap on iPhone and iPad, with optional Apple Health sync.",
+      "category": "Health & Fitness",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "host": "nourish.navbytes.io",
+      "url": "https://nourish.navbytes.io",
+      "appStoreId": "6758568774",
+      "appStoreUrl": "https://apps.apple.com/app/id6758568774",
+      "icon": "/icons/nourish.jpg",
+      "accent": "#2E7D5B",
+      "highlights": [
+        "Saved meals",
+        "Apple Health"
+      ]
+    },
+    {
+      "slug": "spothk",
+      "name": "SpotHK",
+      "tagline": "Real-time Hong Kong car park vacancies & pricing",
+      "description": "Find parking across Hong Kong in seconds with live vacancy data, hourly rates, and turn-by-turn navigation for 4,800+ car parks and street meters.",
+      "category": "Navigation",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "host": "spothk.navbytes.io",
+      "url": "https://spothk.navbytes.io",
+      "appStoreId": "6758913861",
+      "appStoreUrl": "https://apps.apple.com/app/id6758913861",
+      "icon": "/icons/spothk.jpg",
+      "accent": "#2563EB",
+      "highlights": [
+        "4,800+ car parks",
+        "Live vacancies"
+      ]
+    },
+    {
+      "slug": "chessling",
+      "name": "Chessling",
+      "tagline": "A calm daily chess coach for kids ages 6–10",
+      "description": "One short, encouraging visit a day guided by Sage. Designed to build real chess intuition without ads, accounts, or noisy streaks.",
+      "category": "Education",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "host": "chessling.navbytes.io",
+      "url": "https://chessling.navbytes.io",
+      "appStoreId": "6806783762",
+      "appStoreUrl": "https://apps.apple.com/app/id6806783762",
+      "icon": "/icons/chessling.jpg",
+      "accent": "#B45309",
+      "highlights": [
+        "Ages 6–10",
+        "No ads or accounts"
+      ]
+    },
+    {
+      "slug": "chessimals",
+      "name": "Chessimals",
+      "tagline": "Wordless, no-lose chess for younger kids ages 4–8",
+      "description": "Teaches real chess pieces and movement with zero reading required. Works completely offline with no ads, no accounts, and zero data collection.",
+      "category": "Education",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "host": "chessimals.navbytes.io",
+      "url": "https://chessimals.navbytes.io",
+      "appStoreId": "6802131546",
+      "appStoreUrl": "https://apps.apple.com/app/id6802131546",
+      "icon": "/icons/chessimals.jpg",
+      "accent": "#0F766E",
+      "highlights": [
+        "No reading needed",
+        "100% offline"
+      ]
+    },
+    {
+      "slug": "gogarden",
+      "name": "Go Garden",
+      "tagline": "Calm, offline Go (Baduk / Weiqi) for iPhone & iPad",
+      "description": "Learn the rules in minutes and play 9×9 through 19×19 games at your own pace in a serene, distraction-free wooden board environment.",
+      "category": "Games",
+      "platform": "iPhone & iPad",
+      "group": "ios",
+      "host": "gogarden.navbytes.io",
+      "url": "https://gogarden.navbytes.io",
+      "appStoreId": "6811286975",
+      "appStoreUrl": "https://apps.apple.com/app/id6811286975",
+      "icon": "/icons/gogarden.jpg",
+      "accent": "#4D7C0F",
+      "highlights": [
+        "9×9 to 19×19",
+        "Offline play"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "slug": "stackbar",
+      "name": "Stackbar",
+      "tagline": "Native macOS launcher extended in one Swift file",
+      "description": "Apps, files, math, clipboard history, snippets, and menu-bar plugins from a single hotkey — extensible with lightweight Swift scripts.",
+      "category": "macOS",
+      "platform": "macOS · Swift",
+      "group": "web-mac",
+      "host": "stackbar.app",
+      "url": "https://stackbar.app",
+      "repoUrl": "https://github.com/navbytes/stackbar",
+      "glyph": "stackbar",
+      "accent": "#3B82F6"
+    },
+    {
+      "slug": "kundalika",
+      "name": "Kundalika",
+      "tagline": "Free Vedic kundli matching in your browser",
+      "description": "Full Ashtakoot guna milan with the complete eight-koota breakdown, calculated client-side with zero sign-up or tracking.",
+      "category": "Web App",
+      "platform": "Web · Local",
+      "group": "web-mac",
+      "host": "kundalika.app",
+      "url": "https://kundalika.app",
+      "glyph": "kundalika",
+      "accent": "#D97706"
+    },
+    {
+      "slug": "roost",
+      "name": "roost",
+      "tagline": "Session-native terminal multiplexer for AI agent CLIs",
+      "description": "Run and reconnect persistent sessions across Claude Code, Codex, Gemini, pi, opencode, and your shell without losing context.",
+      "category": "Open Source",
+      "platform": "CLI · Agents",
+      "group": "oss",
+      "host": "navbytes.github.io/roost",
+      "url": "https://navbytes.github.io/roost/",
+      "repoUrl": "https://github.com/navbytes/roost",
+      "glyph": "roost",
+      "accent": "#7C3AED"
+    },
+    {
+      "slug": "gh-tui",
+      "name": "gh-tui",
+      "tagline": "Keyboard-driven GitHub cockpit in the terminal",
+      "description": "Review pull requests, inspect diffs and checks, triage issues, and merge cleanly — built over the gh CLI in the spirit of lazygit.",
+      "category": "Open Source",
+      "platform": "TUI · GitHub",
+      "group": "oss",
+      "host": "navbytes.github.io/gh-tui",
+      "url": "https://navbytes.github.io/gh-tui/",
+      "repoUrl": "https://github.com/navbytes/gh-tui",
+      "glyph": "ghtui",
+      "accent": "#10B981"
+    },
+    {
+      "slug": "nt",
+      "name": "nt",
+      "tagline": "Plain-file task & note memory for humans and AI",
+      "description": "Stores tasks in todo.txt and notes in Markdown so your editor, grep, git, and AI coding agents all share the same durable text layer.",
+      "category": "Open Source",
+      "platform": "CLI · Plain Text",
+      "group": "oss",
+      "host": "github.com/navbytes/nt",
+      "url": "https://github.com/navbytes/nt",
+      "repoUrl": "https://github.com/navbytes/nt",
+      "glyph": "nt",
+      "accent": "#E11D48"
+    },
+    {
+      "slug": "pacify",
+      "name": "Pacify",
+      "tagline": "Comprehensive proxy configuration manager for Chrome",
+      "description": "Switch profiles, craft rule-based routing, and manage PAC files cleanly inside Chrome.",
+      "category": "Open Source",
+      "platform": "Chrome Extension",
+      "group": "oss",
+      "host": "github.com/navbytes/pacify",
+      "url": "https://github.com/navbytes/pacify",
+      "repoUrl": "https://github.com/navbytes/pacify",
+      "glyph": "pacify",
+      "accent": "#0891B2"
+    }
+  ],
+  "directory": [
+    {
+      "host": "tripto.navbytes.io",
+      "url": "https://tripto.navbytes.io",
+      "kind": "Web & Shares",
+      "summary": "Tripto landing page, guides & live web trip itineraries"
+    },
+    {
+      "host": "mcp.tripto.navbytes.io",
+      "url": "https://tripto.navbytes.io/guides/ai-trip-planner-mcp",
+      "kind": "MCP Endpoint",
+      "summary": "Hosted Streamable HTTP MCP server for AI trip planning"
+    },
+    {
+      "host": "nourish.navbytes.io",
+      "url": "https://nourish.navbytes.io",
+      "kind": "Web",
+      "summary": "Nourish AI nutrition & saved-meal tracker"
+    },
+    {
+      "host": "spothk.navbytes.io",
+      "url": "https://spothk.navbytes.io",
+      "kind": "Web",
+      "summary": "SpotHK Hong Kong live parking finder"
+    },
+    {
+      "host": "api.spothk.navbytes.io",
+      "url": "https://spothk.navbytes.io",
+      "kind": "Edge API",
+      "summary": "Real-time car park vacancy & tariff feed for SpotHK"
+    },
+    {
+      "host": "chessling.navbytes.io",
+      "url": "https://chessling.navbytes.io",
+      "kind": "Web",
+      "summary": "Chessling daily chess coach for kids (ages 6–10)"
+    },
+    {
+      "host": "chessimals.navbytes.io",
+      "url": "https://chessimals.navbytes.io",
+      "kind": "Web",
+      "summary": "Chessimals wordless chess for kids (ages 4–8)"
+    },
+    {
+      "host": "gogarden.navbytes.io",
+      "url": "https://gogarden.navbytes.io",
+      "kind": "Web",
+      "summary": "Go Garden calm offline Go / Baduk for iOS"
+    },
+    {
+      "host": "stackbar.navbytes.io",
+      "url": "https://stackbar.app",
+      "kind": "Web · macOS",
+      "summary": "Stackbar native macOS launcher & Swift plugin docs"
+    },
+    {
+      "host": "kundalika.app",
+      "url": "https://kundalika.app",
+      "kind": "Companion Domain",
+      "summary": "Kundalika browser-side Vedic kundli matching"
+    }
+  ]
+}

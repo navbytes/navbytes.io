@@ -1,0 +1,16 @@
+{
+  "name": "navbytes-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page and subdomain directory for navbytes.io hosted on Cloudflare Workers.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test tests/*.test.mjs",
+    "dev": "node scripts/build.mjs && wrangler dev",
+    "deploy": "node scripts/build.mjs && wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
