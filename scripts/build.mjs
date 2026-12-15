@@ -871,11 +871,14 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 720px) {
   .wrap { padding: 0 18px; }
+  .header-inner { gap: 8px; }
+  .nav { gap: 2px; }
+  .nav a { padding: 10px 8px; font-size: 13.5px; }
+  .nav a.nav-hide-sm, .nav-label-sm-hide { display: none; }
   .hero { padding: 48px 0 32px; }
   .section { padding: 40px 0; }
   .grid-apps, .grid-tools, .principles { grid-template-columns: 1fr; }
   .card-featured { grid-column: span 1; padding: 22px; }
-  .nav a.nav-hide-sm { display: none; }
   .hero-stats { display: none; }
 }
 
@@ -987,7 +990,7 @@ function renderHtml() {
         <a href="#apps">Apps</a>
         <a href="#tools">Tools</a>
         <a class="nav-hide-sm" href="#directory">Domains</a>
-        <a href="${esc(catalog.site.github)}" target="_blank" rel="noopener">${GITHUB_ICON} GitHub</a>
+        <a href="${esc(catalog.site.github)}" target="_blank" rel="noopener" aria-label="GitHub">${GITHUB_ICON} <span class="nav-label-sm-hide">GitHub</span></a>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">${THEME_ICONS}</button>
       </nav>
     </div>

@@ -728,11 +728,14 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 720px) {
   .wrap { padding: 0 18px; }
+  .header-inner { gap: 8px; }
+  .nav { gap: 2px; }
+  .nav a { padding: 10px 8px; font-size: 13.5px; }
+  .nav a.nav-hide-sm, .nav-label-sm-hide { display: none; }
   .hero { padding: 48px 0 32px; }
   .section { padding: 40px 0; }
   .grid-apps, .grid-tools, .principles { grid-template-columns: 1fr; }
   .card-featured { grid-column: span 1; padding: 22px; }
-  .nav a.nav-hide-sm { display: none; }
   .hero-stats { display: none; }
 }
 
@@ -925,7 +928,7 @@ a:focus-visible, button:focus-visible {
         <a href="#apps">Apps</a>
         <a href="#tools">Tools</a>
         <a class="nav-hide-sm" href="#directory">Domains</a>
-        <a href="https://github.com/navbytes" target="_blank" rel="noopener"><svg class="ico-inline" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.51-.16.51-.36v-1.39c-2.09.45-2.53-.89-2.53-.89-.34-.87-.83-1.1-.83-1.1-.68-.47.05-.46.05-.46.75.05 1.15.77 1.15.77.67 1.15 1.76.82 2.19.62.07-.48.26-.82.48-1.01-1.67-.19-3.42-.83-3.42-3.71 0-.82.29-1.49.77-2.02-.08-.19-.33-.95.07-1.99 0 0 .63-.2 2.06.77a7.17 7.17 0 0 1 3.76 0c1.43-.97 2.06-.77 2.06-.77.4 1.04.15 1.8.07 1.99.48.53.77 1.2.77 2.02 0 2.89-1.76 3.52-3.43 3.71.27.23.51.69.51 1.39v2.06c0 .2.14.44.52.36A7.5 7.5 0 0 0 8 0.5Z"/></svg> GitHub</a>
+        <a href="https://github.com/navbytes" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico-inline" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.51-.16.51-.36v-1.39c-2.09.45-2.53-.89-2.53-.89-.34-.87-.83-1.1-.83-1.1-.68-.47.05-.46.05-.46.75.05 1.15.77 1.15.77.67 1.15 1.76.82 2.19.62.07-.48.26-.82.48-1.01-1.67-.19-3.42-.83-3.42-3.71 0-.82.29-1.49.77-2.02-.08-.19-.33-.95.07-1.99 0 0 .63-.2 2.06.77a7.17 7.17 0 0 1 3.76 0c1.43-.97 2.06-.77 2.06-.77.4 1.04.15 1.8.07 1.99.48.53.77 1.2.77 2.02 0 2.89-1.76 3.52-3.43 3.71.27.23.51.69.51 1.39v2.06c0 .2.14.44.52.36A7.5 7.5 0 0 0 8 0.5Z"/></svg> <span class="nav-label-sm-hide">GitHub</span></a>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
 <svg class="ico-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 1.8v1.7M9 14.5v1.7M1.8 9h1.7M14.5 9h1.7M3.9 3.9l1.2 1.2M12.9 12.9l1.2 1.2M14.1 3.9l-1.2 1.2M5.1 12.9l-1.2 1.2"/></svg>
 <svg class="ico-moon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.8 11.4A6.2 6.2 0 0 1 6.6 3.2a6.4 6.4 0 1 0 8.2 8.2Z"/></svg></button>
